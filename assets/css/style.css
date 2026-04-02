@@ -1,0 +1,252 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #f8f9fa; /* Light background */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+
+.navbar-brand {
+    font-family: 'Russo One', sans-serif;
+    font-size: 1.8rem;
+    color: #fff !important;
+}
+.navbar-brand img {
+    margin-right: 10px;
+}
+/* Navbar Nav Links Font */
+.navbar-nav .nav-link {
+    font-family: 'Russo One', sans-serif; /* Applied Russo One to navbar links */
+}
+
+.navbar-nav .nav-item .btn {
+    /* To align the button vertically with nav-links */
+    display: flex;
+    align-items: center;
+    height: 100%; /* Ensure it takes full height of its container for centering */
+    padding-top: 0.5rem; /* Adjust padding to visually align with other nav links */
+    padding-bottom: 0.5rem; /* Adjust padding to visually align with other nav links */
+    color: #000
+}
+
+.landing-page {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/assets/images/firewood_background.jpg') no-repeat center center/cover; /* Increased overlay darkness */
+    background-attachment: fixed; /* Parallax effect */
+    color: white; /* Ensures general text is white */
+    text-align: center;
+    padding: 100px 0; /* Base padding */
+    display: flex;
+    flex-direction: column; /* Ensure content stacks vertically */
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Set to 100vh to fit screen height */
+    /* Add padding to account for fixed navbar height */
+    padding-top: 70px; /* Adjust this value if your navbar height changes */
+}
+.landing-page .logo-container {
+    max-width: 80%;
+    margin: auto;
+    /* Use margin-top: auto and margin-bottom: auto for vertical centering within flex container */
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.landing-page .logo-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Rounded corners for the logo image */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.landing-page h1 { /* Targeted for Premium Firewood Delivery */
+    color: white; /* Made h1 white */
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9); /* Stronger text shadow for visibility */
+}
+.landing-page p.lead {
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9); /* Stronger text shadow for visibility */
+}
+
+
+h1, h2, h3 {
+    font-family: 'Russo One', sans-serif;
+    color: #212529; /* Darker heading color for general sections */
+}
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    overflow: hidden; /* Ensure rounded corners clip content */
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+.card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 250px; /* Fixed height for consistent image size */
+    object-fit: cover; /* Cover the area, crop if necessary */
+}
+.card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+.card-title {
+    color: #343a40;
+    font-size: 1.75rem;
+    margin-bottom: 15px;
+}
+.card-text {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+.table {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+.table th, .table td { /* Apply padding to both th and td for consistency */
+    padding: 10px 15px; /* Added horizontal padding for better readability */
+    vertical-align: middle;
+}
+
+/* Orange Button Styling */
+.btn-primary {
+    background-color: #e3a220; /* DarkOrange for buttons, matches image */
+    border-color: #e3a220;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 50px; /* Pill-shaped buttons */
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+    font-family: 'Russo One', sans-serif; /* Applied Russo One font to buttons */
+    color: #d6d4d4 !important; /* Made button text white for better visibility */
+}
+.btn-primary:hover {
+    background-color: #c77b1e; /* Darker orange on hover */
+    border-color: #c77b1e;
+    transform: translateY(-2px);
+}
+
+/* Contact Section Styling */
+.contact-section {
+    background-color: #343a40; /* Dark background, matches footer for consistency */
+    color: #fff; /* Default text color for this section */
+}
+
+.contact-section .text-orange {
+    color: #e3a220 !important; /* Specific orange for the "Get in Touch" heading */
+}
+
+.contact-section .contact-icon-lg {
+    color: #e3a220; /* Orange color for phone/email icons */
+    font-size: 3rem; /* Larger icons as per image */
+}
+
+.contact-section .text-white {
+    color: #fff !important; /* Ensure links and text are white */
+}
+
+/* Added styles to allow email to wrap */
+.contact-section .contact-details-group p.fs-4 {
+    word-break: break-word; /* Allow long words to break */
+    min-width: 0; /* Important for flex items to shrink */
+}
+
+
+.contact-section .contact-details-group a:hover {
+    color: #e3a220 !important; /* Orange hover for phone/email links */
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px; /* Space above social icons */
+}
+
+.social-icon-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px; /* Size of the circle */
+    height: 60px; /* Size of the circle */
+    background-color: #fff; /* White background */
+    border-radius: 50%; /* Make it a circle */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-icon-circle i {
+    font-size: 2.5rem; /* Icon size */
+    color: #343a40; /* Dark icon color */
+    transition: color 0.3s ease;
+}
+
+.social-icon-circle:hover {
+    background-color: #e9ecef; /* Lighter background on hover */
+    transform: translateY(-3px); /* Lift effect on hover */
+}
+
+.social-icon-circle:hover i {
+    color: #e3a220; /* Orange icon on hover */
+}
+
+
+footer {
+    background-color: #343a40; /* Dark footer */
+    color: #f8f9fa;
+    padding: 20px 0;
+    text-align: center;
+    /* Removed rounded borders */
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    margin-top: 0; /* Ensures footer sits flush with previous section if desired */
+}
+footer .nav-link {
+    color: #fff !important; /* Made footer links fully white */
+    transition: color 0.3s ease;
+}
+footer .nav-link:hover {
+    color: #e3a220 !important; /* Hover to match primary orange color */
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) { /* Medium and small screens */
+    .landing-page {
+        padding-top: 60px; /* Adjust padding for smaller screens if navbar height is different */
+        min-height: 80vh; /* Adjusted for smaller screens if 100vh pushes content too far down */
+    }
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    .card-title {
+        font-size: 1.5rem;
+    }
+    .card-img-top {
+        height: 200px;
+    }
+    .table th, .table td { /* Adjust table padding on small screens */
+        padding: 8px 10px;
+    }
+    .contact-details-group {
+        flex-direction: column !important; /* Stack phone and email vertically on small screens */
+    }
+    .contact-details-group .mb-3 {
+        margin-bottom: 1.5rem !important; /* Add space between stacked items */
+    }
+    .contact-details-group .me-md-5 {
+        margin-right: 0 !important; /* Remove horizontal margin */
+    }
+    .contact-section .contact-icon-lg {
+        font-size: 2.5rem; /* Slightly smaller icons on mobile */
+    }
+    .contact-section .fs-4 {
+        font-size: 1.25rem !important; /* Adjust text size for email on small screens */
+    }
+    .social-icon-circle {
+        width: 50px; /* Smaller circles on mobile */
+        height: 50px;
+    }
+    .social-icon-circle i {
+        font-size: 2rem; /* Smaller icons inside circles on mobile */
+    }
+}
